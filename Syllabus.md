@@ -14,7 +14,7 @@ Course site: [https://github.com/entertainmenttechnology/Corn-MTEC1005-Fall2021]
 Zoom link: [https://us02web.zoom.us/j/88415443539?pwd=eUVJN0F1akd4RGhPdVpGSHNlNU9kZz09](https://us02web.zoom.us/j/88415443539?pwd=eUVJN0F1akd4RGhPdVpGSHNlNU9kZz09)          
 Slack: [https://MTEC1005-FA21-T.slack.com](https://MTEC1005-FA21-T.slack.com)        
 Email: [JCorn@citytech.cuny.edu](mailto:JCorn@citytech.cuny.edu)        
-Office hours: Remotely, Tuesdays 2-3 PM, Wednesdays 12-1PM + by appointment        
+Office hours: Remotely, Tuesdays 2-3 PM, Fridays 1:30-2:30PM + by appointment        
 Sign up for office hour time slots through the Calendly link: [https://calendly.com/jcorn-mtec](https://calendly.com/jcorn-mtec)    
 
 ### COURSE DESCRIPTION  
