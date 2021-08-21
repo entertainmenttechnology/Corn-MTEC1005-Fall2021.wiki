@@ -22,7 +22,7 @@ There are two ways of purchasing the kit:
 (1) [Servomotor, RC (Hobby) 5VDC](https://www.digikey.com/product-detail/en/169/1528-1076-ND/5154651) (if ordering from elsewhere, make sure solderless connector is included)    
 (1) [Jumper Wire Male to Male 6" - 28 AWG](https://www.digikey.com/product-detail/en/PRT-12795/1568-1512-ND/5993860)    
 (1) [Jumper Wire Female to Female 6" - 28 AWG](https://www.digikey.com/product-detail/en/PRT-12796/1568-1513-ND/5993861)    
-(4) [Tactile Switch Through Hole](https://www.digikey.com/product-detail/en/1-1825910-0/450-1652-ND/1632538) (or any switches w/ similar specs)   
+(4) [Tactile Switch Through Hole](https://www.digikey.com/en/products/detail/e-switch/TL1105FF160Q/1144794) (or any switches w/ similar specs)   
 (1) [Wire Stripper / Cutter 10-22 AWG](https://www.digikey.com/product-detail/en/JIC-1022/K521-ND/1218354)    
 (1) [22 AWG Hook-Up Wire Solid Yellow 25'](https://www.digikey.com/product-detail/en/PRT-08024/1568-1564-ND/6833923) (or any other color) 
 
