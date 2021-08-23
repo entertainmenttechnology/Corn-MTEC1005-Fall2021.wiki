@@ -4,7 +4,7 @@ Emerging Media Technologies (MTEC)
 Department of Entertainment Technology   
 New York City College of Technology    
 City University of New York  
-Spring 2021   
+Fall 2021   
   
 ## COURSE INFORMATION  
 When: Tuesdays 11:30 AM - 2:00 PM        
