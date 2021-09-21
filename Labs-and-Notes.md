@@ -49,7 +49,8 @@ Does physical computing _always_ involve human-centered interfaces?
 [Cockroach Controlled Robot by Garnet Hertz](https://youtu.be/7mTb7LYj7KE)      
 
 ### LAB    
-9/14: [LAB: ELECTRONICS PRIMER PART 1](https://drive.google.com/file/d/1Gp03s7d0nD-1AAz9Lq2kFldbw2sMVcOA/view?usp=sharing). 
+9/14: [LAB: ELECTRONICS PRIMER PART 1](https://drive.google.com/file/d/1Gp03s7d0nD-1AAz9Lq2kFldbw2sMVcOA/view?usp=sharing)  
 
-### LAB    
-9/21: [LAB: ELECTRONICS PRIMER PART 1](https://drive.google.com/file/d/1Gp03s7d0nD-1AAz9Lq2kFldbw2sMVcOA/view?usp=sharing). 
+## SESSION 3 
+### LAB     
+9/21: [LAB: MAKING LIGHT](https://drive.google.com/file/d/1XU4CFjBYgJcgJVTU37x9eca0TVvn6i4I/view?usp=sharing)    
