@@ -66,3 +66,7 @@ Does physical computing _always_ involve human-centered interfaces?
 ## SESSION 6  
 ### LAB  
 10/12: [LAB: ANALOG INPUT](https://drive.google.com/file/d/1pgMI_otm5KnxkgWk2hXcrWIgV1jDxWdd/view?usp=sharing)     
+
+## SESSION 7   
+### LAB   
+10/19:  [LAB: PIEZO](https://drive.google.com/file/d/1TxK6NVbFhjr2vzdFa4ZExFAAA8ZWykVu/view?usp=sharing)    
