@@ -70,3 +70,7 @@ Does physical computing _always_ involve human-centered interfaces?
 ## SESSION 7   
 ### LAB   
 10/19:  [LAB: PIEZO](https://drive.google.com/file/d/1TxK6NVbFhjr2vzdFa4ZExFAAA8ZWykVu/view?usp=sharing)    
+   
+## SESSION 8    
+### LAB   
+10/26:  [LAB: SERVO](https://drive.google.com/file/d/10K3_lUOLXa3SAJc6Iie_zrDt8pwBr3N6/view?usp=sharing)    
