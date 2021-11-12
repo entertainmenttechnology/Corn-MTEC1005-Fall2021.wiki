@@ -86,3 +86,7 @@ Does physical computing _always_ involve human-centered interfaces?
 ## SESSION 9    
 ### LAB    
 11/2:   [LAB: SERVO CONTINUED](https://drive.google.com/file/d/17TK5BfyywkZ18Hk3Fd-quGKnwSn0L1F3/view?usp=sharing)   
+   
+## SESSION 10    
+### LAB    
+11/9:   [LAB: ELECTRONICS PRIMER PART 2](https://drive.google.com/file/d/1_1woLUdJ4LkJ-qpD42bw0d5c-ZuHmRSd/view?usp=sharing)     
